@@ -1,7 +1,7 @@
 [versions]
 kotlin = "2.3.21"
 dokka = "2.2.0"
-publish = "0.34.0"
+publish = "0.36.0"
 paper = "1.21.11-R0.1-SNAPSHOT"
 command = "11.1.0"
 serialization = "2.3.21"
